@@ -17,7 +17,7 @@ a{
     margin: 0 auto;
 }
 header{
-    background-color: #005a8d;
+    background-color: #0039beec;
     color: white;
     padding: 2px 0;
 }
@@ -38,11 +38,16 @@ header nav ul li a{
     font-size: 16px;
 }
 .logo{
-    display: flex;
+    display: flex;  
+}
+.logo img{
+    width: 10%;
+    border-radius: 100%;
 }
 .nome{
     width: 70%;
     margin-left: 2px;
+    text-align: center;
 }
 .nome h1{
     font-family: "Poppins", sans-serif;
@@ -72,7 +77,7 @@ header nav ul li a{
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
 }
 .carousel-item img{
-    max-width: 100%;
+    max-width: 80%;
     height: auto;
     margin-right: 1px;
     border-radius: 8px;
@@ -81,9 +86,10 @@ header nav ul li a{
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    background-color: rgba(0,90,141, 0.7);
+    background-color: #002781d8;
     color: white;
     border: none;
+    border-radius: 4px;
     font-size: 2rem;
     cursor: pointer;
     padding: 10px;
@@ -116,7 +122,7 @@ header nav ul li a{
 }
 footer{
     text-align: center;
-    background-color: #005a8d;
+    background-color: #0039beec;
     color: white;
     padding: 10px;
     margin-top: 50px;
@@ -157,7 +163,7 @@ footer{
     margin-top: 0;
 }
 .content-item ul li{
-    background: #005a8d;
+    background: #002b8fec;
     color: white;
     padding: 10px 13px;
     margin: 8px;
@@ -167,12 +173,12 @@ footer{
     display: flex;
     align-items: center;
     gap: 10px;
-    box-shadow: 2px 2px 5px rgba(0,0,0,2.2)
+    box-shadow: 2px 2px 6px #00174eec
 }
 .content-item ul li:before{
     content: "\2714";
     font-size: 18px;
-    color: #f5cc00;
+    color: #00f53d;
 }
 img{
     max-width: 100%;
@@ -199,17 +205,18 @@ img{
     .menu-toggle{
         display: block;
     }
-}
-.menu{
-    display: none;
-    flex-direction: column;
-    background: #005a8d;
-    width: 100%;
-    text-align: center;
-}
-.menu.show{
-    display: flex;
-}
-.menu li{
-    padding: 10px;
+
+    .menu{
+        display: none;
+        flex-direction: column;
+        background: #0039beec;
+        width: 100%;
+        text-align: center;
+    }
+    .menu.show{
+        display: flex;
+    }
+    .menu li{
+        padding: 10px;
+    }
 }
