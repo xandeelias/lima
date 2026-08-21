@@ -35,17 +35,17 @@ header nav ul{
 header nav ul li a{
     color: white;
     text-decoration: none;
-    font-size: 16px;
+    font-size: 18px;
 }
 .logo{
     display: flex;  
 }
 .logo img{
-    width: 10%;
+    width: 20%;
     border-radius: 100%;
 }
 .nome{
-    width: 70%;
+    width: 300%;
     margin-left: 2px;
     text-align: center;
 }
@@ -57,7 +57,7 @@ header nav ul li a{
 }
 .carousel{
     position: relative;
-    max-width: 100%;
+    max-width: 100%;        
     margin-top: 50px;
     align-items: center;
     overflow: hidden; /*Garante que apenas um item seja visível*/
@@ -77,7 +77,7 @@ header nav ul li a{
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
 }
 .carousel-item img{
-    max-width: 80%;
+    max-width: 60%;
     height: auto;
     margin-right: 1px;
     border-radius: 8px;
@@ -198,14 +198,13 @@ img{
     font-size: 24px;
     background: none;
     border: none;
-    color: white;
+    color: white;   
     cursor: pointer;
 }
 @media(max-width: 768px){
     .menu-toggle{
         display: block;
     }
-
     .menu{
         display: none;
         flex-direction: column;
